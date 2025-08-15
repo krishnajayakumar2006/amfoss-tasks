@@ -1,1 +1,11 @@
-
+#print a star pattern
+    *
+   * *
+  *   *
+ *     *
+*********
+print("    *")
+print("   * *")
+print("  *   *")
+print(" *     *")
+print("*********")
